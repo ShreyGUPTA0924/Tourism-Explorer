@@ -1,0 +1,23 @@
+{
+  "name": "hd-backend",
+  "main": "index.js",
+  "compatibility_date": "2025-09-12",
+  "dev": {
+    "port": 3001
+  },
+  "compatibility_flags": [
+    "nodejs_compat",
+    "enable_nodejs_http_server_modules",
+    "enable_nodejs_http_modules",
+    "experimental"
+  ],
+  "vars": {
+    "DEV_DOMAIN": "",
+    "STAGING_DOMAIN": "",
+    "PROD_DOMAIN": "",
+    "ENVIRONMENT": "development",
+    // Real value lives in src/backend/.dev.vars (gitignored), which wrangler
+    // merges in automatically at dev time and overrides this placeholder.
+    "GEOAPIFY_API_KEY": ""
+  }
+}

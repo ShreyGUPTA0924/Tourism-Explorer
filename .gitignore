@@ -1,0 +1,8 @@
+node_modules
+dist
+.dev.vars
+src/backend/.dev.vars
+.wrangler
+*.log
+.DS_Store
+stats.html

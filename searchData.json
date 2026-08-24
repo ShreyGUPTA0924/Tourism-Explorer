@@ -1,0 +1,94 @@
+[
+  {
+    "component": "tourism-explorer",
+    "componentID": 0,
+    "componentPrimaryName": "",
+    "templateID": 0,
+    "entities": [
+      {
+        "word": "New York",
+        "wgID": 1000,
+        "wgName": "CITIES",
+        "collectionName": "CITIES",
+        "collectionType": "HD_LOCATION",
+        "wgUGC": 0,
+        "templateID": 0,
+        "entityInfo": {
+          "geo": {
+            "tz": "America/New_York",
+            "lat": 40.71427,
+            "city": "New York City",
+            "long": -74.00597,
+            "state": "New York",
+            "country": "United States",
+            "district": null,
+            "stateAbb": "NY",
+            "stateCode": "US.NY",
+            "countryQID": "Q30",
+            "countryCode": "US",
+            "districtCode": ""
+          },
+          "manual": 1,
+          "labelSource": "wiki"
+        },
+        "compInfo": null,
+        "entityType": "LOCATION",
+        "sourceID": "5128581",
+        "IDs": {
+          "wikiQID": "Q60",
+          "TPcityID": 20857,
+          "geonameID": 5128581
+        },
+        "componentName": "tourism-explorer",
+        "componentID": 0,
+        "info": {
+          "Type": "cities"
+        },
+        "description": "largest city in the United States",
+        "qualifierReqd": 0,
+        "priority": 8,
+        "isEnabled": 1,
+        "keywordRequired": 0,
+        "primaryText": "",
+        "relevanceScore": 100,
+        "sourceValue": 9454995,
+        "index": 23,
+        "wgInfo": {
+          "Type": "cities"
+        },
+        "primaryID": "5128581"
+      }
+    ],
+    "query": "Tourist attractions in New York",
+    "componentEnabled": true,
+    "keyword": [
+      {
+        "word": "tourist attractions",
+        "description": ""
+      }
+    ],
+    "compInfo": null,
+    "queryTerm": "tourist attractions in new york",
+    "disambiguationType": 3,
+    "ugc": false,
+    "time": "2026-08-24T07:11:58.831Z",
+    "qualifierReqd": false,
+    "genericQuery": "tourist attractions in HD_LOCATION__STATES_ADMIN1",
+    "unambiguous": true,
+    "unresolvedQuery": "",
+    "queryRegex": "tourist\\s+attractions?\\s+(in|near)\\s+HD_LOCATION__([^\\s]+)(__\\w+)?.*",
+    "explain": {
+      "tC": 31,
+      "uC": 0,
+      "tW": 5,
+      "uW": 0,
+      "pR": 100
+    },
+    "wgUGC": false,
+    "quickView": 3,
+    "suggestedPlace": "sidebar",
+    "_processedQuery": "tourist attractions in new york",
+    "_disambiguationType": 3,
+    "componentType": "internal"
+  }
+]
